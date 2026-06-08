@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Sanjai 👋
 
-<!--
-**sanjai-ux/sanjai-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Interested in:
+- Software Development
+- Web Development
+- Java Programming
+- Python Programming
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently Learning:
+- Data Structures and Algorithms
+- Full Stack Development
+- Git & GitHub
+
+📫 Reach me:
+- LinkedIn: Your LinkedIn Link
+- Email: yourmail@gmail.com
+
+## Skills
+
+Java | Python | C | HTML | CSS | JavaScript | Git
+
+## Goals
+
+- Improve Problem Solving
+- Build Real-world Projects
+- Get placed in a top IT Company
