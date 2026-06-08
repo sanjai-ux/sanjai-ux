@@ -1,4 +1,4 @@
-# Hi, I'm Sanjai 👋
+# I'm Sanjai 👋
 
 🎓 Computer Science Engineering Student
 
