@@ -14,8 +14,8 @@
 - Git & GitHub
 
 📫 Reach me:
-- LinkedIn: Your LinkedIn Link
-- Email: yourmail@gmail.com
+- LinkedIn: www.linkedin.com/in/sanjai-venkatesh-19b34828b
+- Email: sanjaiv775@gmail.com
 
 ## Skills
 
